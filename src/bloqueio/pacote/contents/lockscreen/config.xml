@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+  <!-- Gravadas em ~/.config/kscreenlockerrc, grupo [Greeter][LnF][General], pelo instalar.sh do bloqueio -->
+  <group name="General">
+    <entry name="nomeCompleto" type="String">
+      <label>Nome mostrado embaixo da foto (o nome completo da conta; vazio: o login)</label>
+      <default></default>
+    </entry>
+    <entry name="mostrarEmReproducao" type="Bool">
+      <label>Mostra o que está tocando, com os controles, como o macOS</label>
+      <default>true</default>
+    </entry>
+    <entry name="fundoReserva" type="String">
+      <label>Imagem usada só quando o greeter não dá o papel de parede (testes)</label>
+      <default></default>
+    </entry>
+  </group>
+</kcfg>

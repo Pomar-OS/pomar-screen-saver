@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Pomar OS"
+            }
+        ],
+        "Category": "",
+        "Description": "Tela de bloqueio no estilo do macOS (só a tela de bloqueio; o resto vem do tema global em uso)",
+        "Id": "org.pomar.bloqueio",
+        "License": "GPLv2+",
+        "Name": "Pomar: tela de bloqueio",
+        "ServiceTypes": [
+            "Plasma/LookAndFeel"
+        ],
+        "Version": "1.0"
+    },
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "X-Plasma-APIVersion": "2"
+}

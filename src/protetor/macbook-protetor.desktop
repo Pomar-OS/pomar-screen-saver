@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Protetor de Tela
+Comment=Escolha o protetor de tela, quando ele começa e quando exigir a senha
+Exec=macbook-protetor ajustes
+Icon=preferences-desktop-screensaver
+Categories=Settings;DesktopSettings;
+Keywords=protetor;tela;screensaver;bloqueio;senha;inatividade;
+StartupWMClass=macbook-protetor
