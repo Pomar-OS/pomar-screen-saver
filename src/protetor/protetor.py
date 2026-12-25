@@ -796,6 +796,7 @@ def rodar_tela(nome, previa=False):
     janelas[0].activeChanged.connect(lambda: QTimer.singleShot(300, focar) if not janelas[0].isActive() else None)
     print('pronto', flush=True)
     app.exec_()
+    app.removeEventFilter(filtro)      # filtro Python no app: na faxina do fim do processo derruba o PyQt (SIGSEGV)
     for v in janelas:
         v.hide()
     return saida.codigo
